@@ -1,0 +1,46 @@
+# QEMU configure log Tue Dec 22 13:29:56 PST 2026
+# Configured with: '/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure' '--help'
+
+#
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
+cc -m64 -m64 -c -o config-temp/qemu-conf.o config-temp/qemu-conf.c
+/mnt/c/Users/wimmi/AndroidStudioProjects/MAUIEmulator/native-qemu/scripts/../.build-arm64-v8a/qemu-9.2.0/configure: 115: cc: not found
